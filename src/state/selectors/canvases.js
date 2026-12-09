@@ -147,8 +147,7 @@ export const getPreviousCanvasGrouping = createSelector([getCanvasGroupings, get
  */
 export const getCanvasLabel = createSelector(
   [getCanvas, getManifestLocale],
-  (canvas, locale) => { 
-    debugger;
+  (canvas, locale) => {
     return canvas && (canvas.getLabel().length > 0 ? canvas.getLabel().getValue(locale) : String(canvas.index + 1));
   },
 );
